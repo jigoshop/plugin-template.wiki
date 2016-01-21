@@ -1,3 +1,4 @@
+###Internal Development Standards
 At Jigoshop, our team of developers follow a set of the same rules and policies for the development of each plugin. Our procedures were designed to achieve following objectives:
 
 * Design code and files for performance so that a website with even 15 Jigoshop plugins can be fast
