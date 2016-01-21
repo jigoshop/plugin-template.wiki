@@ -29,8 +29,7 @@ Here you can find an [implementation]
 (https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Shipping/FlatRate.php)
 
 ### Managing Jigoshop Options
-To get access to [Jigoshop\Core\Options] object
-(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Core/Options.php)
+To get access to [Jigoshop\Core\Options](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Core/Options.php) object.
 use:
 ```php
 $options = \Jigoshop\Integration::getOptions();
@@ -112,23 +111,21 @@ array(
 ```php
 \Jigoshop\Integration::getCart();
 ```
-It will return a [\Jigoshop\Entity\Cart] object.
-(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Cart.php)
+It will return a [\Jigoshop\Entity\Cart](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Cart.php) object.
 
 ###To get an Order object use:
 ```php
 \Jigoshop\Integration::getOrderService()->find($id);
 ```
-It will return a object specified by $id [\Jigoshop\Entity\Order]
-(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Order.php).
+It will return a [\Jigoshop\Entity\Order]
+(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Order.php) object specified by $id.
 To use other ways to get the order please check the implementation of [Jigoshop\Service\OrderService](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Service/OrderService.php)
 
 ###To get a Product object use:
 ```php
 \Jigoshop\Integration::getProductService()->find($id);
 ```
-It will return a [\Jigoshop\Entity\Product]object specified by $id.
-(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Product.php)
+It will return a [\Jigoshop\Entity\Product](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Product.php) object specified by $id.
 To use other ways to get the product please check the implementation of [Jigoshop\Service\ProductService](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Service/ProductService.php)
 
 ### To check which Jigoshop page is loaded use:
@@ -143,23 +140,20 @@ The list of avaliable pages you can find [here]
 ```php
 \Jigoshop\Integration::getCart();
 ```
-It will return a [\Jigoshop\Entity\Cart] object.
-(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Cart.php)
+It will return a [\Jigoshop\Entity\Cart](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Cart.php) object.
 
 ###To get an Order object use:
 ```php
 \Jigoshop\Integration::getOrderService()->find($id);
 ```
-It will return a [\Jigoshop\Entity\Order] object specified by $id.
-(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Order.php)
-To use other ways to get the order please check the implementation of [Jigoshop\Service\OrderService](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Service/OrderService.php)
+It will return a [\Jigoshop\Entity\Order](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Order.php) object specified by $id.
+To use other ways to get the order please check the implementation of [Jigoshop\Service\OrderService](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Service/OrderService.php) interface.
 
 ###To get a Product object use:
 ```php
 \Jigoshop\Integration::getProductService()->find($id);
-```interface
-It will return a [\Jigoshop\Entity\Product] object specified by $id.
-(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Product.php)
+```
+It will return a [\Jigoshop\Entity\Product](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Entity/Product.php) object specified by $id.
 To use other ways to get product please check the implementation of [Jigoshop\Service\ProductService](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Service/ProductService.php)
 
 ### To check which Jigoshop page is loaded use:
@@ -173,6 +167,5 @@ The list of avaliable pages you can find [here]
 ```php
 \Jigoshop\Integration::getAdminPages()->isProductsList();
 ```
-Which will return an [\Jigoshop\Admin\Pages] object.
-(https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Admin/Pages.php)
+Which will return an [\Jigoshop\Admin\Pages](https://github.com/jigoshop/Jigoshop2/blob/master/src/Jigoshop/Admin/Pages.php) object.
 
