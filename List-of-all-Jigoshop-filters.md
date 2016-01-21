@@ -1,21 +1,5 @@
 ### apply_filters
 
-* src\Jigoshop
-	* Integration.php
-		* apply_filters('jigoshop_order_product_title', $value, $product, $item);
-		* apply_filters('jigoshop_product_get_regular_price', $state['regular_price'], $id);
-		* apply_filters('jigoshop_product_get_price_html', $html, new \jigoshop_product($product), $price);
-		* apply_filters('jigoshop_add_to_cart_validation', $value, $id, $quantity);
-		* apply_filters('jigoshop_product_get_price', $price, $product->getId());
-		* apply_filters('jigoshop_cart_product_title', $value, new \jigoshop_product($product));
-		* apply_filters('jigoshop_product_price_display_in_cart', $value, $product->getId(), $values);
-		* apply_filters('jigoshop_product_total_display_in_cart', $value, $product->getId(), $values);
-		* apply_filters('jigoshop_product_subtotal_display_in_cart', $value, $product->getId(), $values);
-		* apply_filters('jigoshop_payment_gateways', array());
-		* apply_filters('jigoshop_shipping_methods', array());
-* src\Jigoshop\Container
-	* Configuration.php
-		* apply_filters('jigoshop\container\configuration', $configurations);
 * src\Jigoshop\Core
 	* Emails.php
 		* apply_filters('jigoshop_order_email_variables_description', array(
