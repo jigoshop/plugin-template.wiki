@@ -74,7 +74,7 @@
 		* apply_filters('jigoshop_widget_login_redirect', $accountUrl);
 * templates
 	* shop.php
-		* apply_filters('jigoshop\shop\content\title', '<h1 class="page-title">' . $title . '</h1>');
+		* apply_filters('jigoshop\shop\content\title', `'<h1 class="page-title">' . $title . '</h1>'`);
 		* apply_filters('the_content', $content);
 * templates\admin\product\box\attributes
 	* attribute.php
